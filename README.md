@@ -6,7 +6,7 @@
 ---
 
 ## 🚀 About Me
-I’m an **Automation Test Engineer with 3.8+ years of experience**, skilled in **Web, Mobile, and API test automation**.  
+I’m an **Automation Test Engineer with 4+ years of experience**, skilled in **Web, Mobile, and API test automation**.  
 I specialize in building **scalable automation frameworks** using **Java, Selenium, Appium, RestAssured, and TestNG**, with hands-on experience in **reporting, CI/CD, and DevOps tools**.  
 I’m passionate about **clean code, reusability, and efficient test design** to ensure faster and reliable releases.  
 
