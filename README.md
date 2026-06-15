@@ -23,7 +23,7 @@ I’m passionate about **clean code, reusability, and efficient test design** to
 ---
 
 ## 📂 Featured Projects
-- 🔹 **[Selenium Automation Framework](#)** → Hybrid framework (POM + TestNG + Extent Reports + Data-driven testing)  
+- 🔹 **[WebTestEngine](#)** → Hybrid framework (POM + TestNG + Allure Reports + Data-driven testing)  
 - 🔹 **[API Automation Framework](#)** → RestAssured + TestNG + DB Validation + Allure Reports  
 - 🔹 **[Appium Mobile Framework](#)** → Native Android automation with Appium, TestNG, and reporting integration  
 - 🔹 **[Hybrid Project](#)** → End-to-End Automation (Web + API + DB combined flow)  
